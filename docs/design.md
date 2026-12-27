@@ -1,6 +1,6 @@
 # Gate controller: design
 
-Status: 2026-12-26. Implemented and deployed.
+Status: 2026-12-27. Implemented, tested and deployed.
 
 ## 1. Goal
 
@@ -128,8 +128,10 @@ controller, nothing publishes from the MQTT event thread, because that can deadl
 
 ## 7. Bring-up
 
-1. `git init` and commit. The firmware version comes from the git commit; without git every build has the
-   same version, and updates are refused as already installed.
+For a new board:
+
+1. Build from a git checkout, not a copy without `.git`. The firmware version comes from the git commit;
+   without it every build has the same version, and updates are refused as already installed.
 2. Flash with `scripts/run.sh --erase` and enter the settings on the setup page.
 3. Test with an LED on GPIO 2: open, close, reset and power cut in both states, broker restart, Wi-Fi
    loss, a retained `gate/set`, an update (also while open) and a rollback.
