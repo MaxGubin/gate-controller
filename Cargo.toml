@@ -1,0 +1,6 @@
+# Host workspace: code that can be tested on the PC. The ESP32 firmware is a separate
+# workspace in firmware/, with its own target and toolchain.
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+exclude = ["firmware"]
