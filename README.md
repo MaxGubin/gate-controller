@@ -2,8 +2,8 @@
 
 ESP32-C6 firmware that opens a gate from Home Assistant over MQTT. See the [design](docs/design.md).
 
-**Status:** written, not yet tested on a board. Follow the [bring-up steps](docs/design.md#7-bring-up)
-before connecting the gate opener.
+**Status:** tested on a board and working. When setting up a new board, follow the
+[bring-up steps](docs/design.md#7-bring-up) before connecting the gate opener.
 
 GPIO 2 is active while the gate is commanded open. It needs a 10 kΩ pull-down and a relay module; see
 [Hardware](docs/design.md#3-hardware).
