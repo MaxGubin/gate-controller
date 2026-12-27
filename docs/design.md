@@ -135,9 +135,7 @@ For a new board:
 2. Flash with `scripts/run.sh --erase` and enter the settings on the setup page.
 3. Test with an LED on GPIO 2: open, close, reset and power cut in both states, broker restart, Wi-Fi
    loss, a retained `gate/set`, an update (also while open) and a rollback.
-4. Check the status LED colours. In `status_led.rs`, red and green are encoded as RGB but purple as GRB,
-   so one of them is wrong on any given LED.
-5. Connect the relay and repeat the restart tests, then connect the opener.
+4. Connect the relay and repeat the restart tests, then connect the opener.
 
 ## 8. Decisions and open questions
 
